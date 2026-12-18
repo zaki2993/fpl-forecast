@@ -1,4 +1,15 @@
 {
   "season": "2026-27",
-  "gameweeks": []
+  "gameweeks": [
+    {
+      "gw": 15,
+      "mode": "live",
+      "predicted": 60.65,
+      "real": 50,
+      "average": 55,
+      "highest": 145,
+      "captain": "Haaland",
+      "captain_points": 6
+    }
+  ]
 }
