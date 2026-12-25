@@ -10,6 +10,16 @@
       "highest": 145,
       "captain": "Haaland",
       "captain_points": 6
+    },
+    {
+      "gw": 16,
+      "mode": "live",
+      "predicted": 62.26,
+      "real": 83,
+      "average": 68,
+      "highest": 155,
+      "captain": "Haaland",
+      "captain_points": 13
     }
   ]
 }
