@@ -30,6 +30,16 @@
       "highest": 136,
       "captain": "B.Fernandes",
       "captain_points": 6
+    },
+    {
+      "gw": 18,
+      "mode": "live",
+      "predicted": 58.03,
+      "real": 92,
+      "average": 56,
+      "highest": 140,
+      "captain": "B.Fernandes",
+      "captain_points": 8
     }
   ]
 }
